@@ -14,4 +14,14 @@ If you wish to build Nortantis from source rather than use the installers, do th
 
 <br>
 
+## Name and trademark
+
+Nortantis™ is a trademark of Joseph Heydorn. The AGPL license covers the code, not the name. As section 7(e) of the license allows, it doesn't grant any rights to use the name "Nortantis".
+
+You're welcome to fork Nortantis and to share your changes under the AGPL. If you distribute a modified version, give it a different name, and don't use the Nortantis name or icon in a way that suggests it's the official Nortantis or that it's endorsed by its author. Saying that your project is "based on Nortantis" is fine.
+
+Don't publish Nortantis, or a version of it, in an app store or other marketplace under the name Nortantis without permission. Sharing unmodified copies of Nortantis anywhere else is fine.
+
+<br>
+
 Privacy policy: This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. (I had to add this for digital signing. Nortantis doesn't transfer any personal information.)
